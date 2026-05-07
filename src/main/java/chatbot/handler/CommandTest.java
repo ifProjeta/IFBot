@@ -1,9 +1,13 @@
 package chatbot.handler;
 
+import chatbot.repository.MainController;
+
 //--/ dependecias \--
 // CommandHandler
 
 public class CommandTest implements Command{
+
+    MainController mainController = new MainController();
 
     public String execute(chatbot.entity.Message messageData) {
         String[] text = messageData.getText();
@@ -11,8 +15,9 @@ public class CommandTest implements Command{
 
         for (String string : text) {
           answer +=  " "  + string;   
-        }  
+        }
 
+        mainController.addNewUser("jose", "jose@gmail.com", messageData.getChatid());
 
         return answer;
     }

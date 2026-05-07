@@ -8,7 +8,7 @@ public class ApplicationInicializer {
 
     public static void main(String[] args){
     
-        //AcessingData.startDB(args);
+        AcessingData.startDB(args);
         //inicializa o banco de dados
 
         TelegramBotStarter.botStart();

@@ -19,9 +19,9 @@ import chatbot.entity.Message;
 
 public class MainBot implements LongPollingSingleThreadUpdateConsumer{
 
-    private static final Dotenv dotenv = Dotenv.load();//cria uma ligação com o arquivo .env
-    private static final String botToken = dotenv.get("TELEGRAM_TOKEN");//acessa o arquivo .env e retorna a chave do bot telegram 
-    private static final TelegramClient bot = new OkHttpTelegramClient(botToken); // cria um objeto do bot que serve para gerenciar requisições
+    private final Dotenv dotenv = Dotenv.load();//cria uma ligação com o arquivo .env
+    private final String botToken = dotenv.get("TELEGRAM_TOKEN");//acessa o arquivo .env e retorna a chave do bot telegram 
+    private final TelegramClient bot = new OkHttpTelegramClient(botToken); // cria um objeto do bot que serve para gerenciar requisições
 
     private CommandDispatcher commandDispatcher;//objeto que ira gerenciar todas as respostas
     public MainBot(){

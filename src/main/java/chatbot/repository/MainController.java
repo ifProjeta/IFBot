@@ -24,6 +24,7 @@ public class MainController {
     User n = new User(name, email, chatId);
     userRepository.save(n);
     return "Saved";
+    
   }
 
   @GetMapping(path="/all")

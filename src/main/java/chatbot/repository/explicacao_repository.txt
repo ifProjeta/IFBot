@@ -1,1 +1,4 @@
 Interfaces que estendem JpaRepository — o Spring Data gera o SQL automaticamente. Você declara métodos como findByToken(String token) ou findBySchoolClassAndDateBetween(...) e o Hibernate monta a query. Aqui também ficam as queries JPQL customizadas com @Query quando o nome do método ficaria grande demais — só acesso ao banco.
+
+
+https://www.geeksforgeeks.org/java/spring-boot-crudrepository-with-example/
