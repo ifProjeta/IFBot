@@ -1,0 +1,6 @@
+telegramBotConfigs serve para iniciar o bot e receber as informações a cada texto mandado pelo usuario
+
+SecurityConfig define quais endpoints REST são públicos e quais exigem autenticação por token.
+
+O SchedulerConfig habilita o @Scheduled globalmente na aplicação com @EnableScheduling.
+

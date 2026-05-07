@@ -1,0 +1,18 @@
+aqui é onde cada comando vai ser tratado
+
+ira ser chamado pelo dispatcher e vai definindo a resposta dos comando, seguindo uma linha de aprofundamento do comando
+
+como funciona
+    -recebe o comando(precisa ser comando)
+    -verifica se o usuario tem premissao
+    -divide o comando a cada '_'
+    -vai se aprofundando na resposta 
+    
+    ex:
+    /professor_tiagoLo_horarios
+
+    1.separa os comandos ("/professor", "tiagoLo", "horarios")
+    2.chama a função professor.java
+    3.chama a funação tiagoLo
+    4.chama a funação horarios
+    5.retorana a resposta contida em horarios_tiagolo

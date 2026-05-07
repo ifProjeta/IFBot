@@ -1,0 +1,49 @@
+As entidades JPA — são o espelho do banco de dados em Java. Cada classe vira uma tabela, cada campo vira uma coluna. Aqui ficam também os relacionamentos (@ManyToOne, @OneToMany) e o enum Role com os valores ALUNO, PROFESSOR e SEPAE— só estrutura de dados.
+
+-----------------------------------
+
+user.java
+-id 
+-name
+-email
+-token 
+-chatId 
+-role 
+-schoolClass 
+
+-----------------------------------
+
+Role.java
+papeis do user, define suas perimissoes
+-ALUNO — pode consultar horário, provas, cardápio e avisos
+-PROFESSOR — tudo do aluno + cadastrar provas e avisos da sua turma
+-SEPAE — acesso total, incluindo cardápio e avisos para toda a escola
+
+-----------------------------------
+
+SchoolClass.java
+-id
+-grade
+-shift
+-users
+-schedules
+
+-----------------------------------
+
+Schedule.java
+-id
+-subject
+-dayOfWeek
+-startTime
+-schoolClass
+
+-----------------------------------
+
+Notice.java
+-id
+-title
+-content
+-createdAt
+-notified
+-sendTime
+-schoolClass
